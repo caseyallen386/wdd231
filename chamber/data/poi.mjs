@@ -1,6 +1,6 @@
 let pointsOfInterest = [
   {
-    "index":0,
+    "index": 0,
     "name": "Ogden Union Station",
     "category": "History & Culture",
     "address": "2501 Wall Ave, Ogden, UT 84401",
@@ -9,7 +9,7 @@ let pointsOfInterest = [
     "website": "https://theunionstation.org/explore/"
   },
   {
-    "index":1,
+    "index": 1,
     "name": "George S. Eccles Dinosaur Park",
     "category": "Family Attraction",
     "address": "1544 Park Blvd, Ogden, UT 84401",
@@ -18,7 +18,7 @@ let pointsOfInterest = [
     "website": "https://www.dinosaurpark.org/"
   },
   {
-    "index":2,
+    "index": 2,
     "name": "Historic 25th Street",
     "category": "Shopping & Entertainment",
     "address": "100-499 25th Street, Ogden, UT 84401",
@@ -27,7 +27,7 @@ let pointsOfInterest = [
     "website": "https://www.visitogden.com/things-to-do/attractions/"
   },
   {
-    "index":3,
+    "index": 3,
     "name": "Fort Buenaventura",
     "category": "History & Recreation",
     "address": "2450 A Avenue, Ogden, UT 84401",
@@ -36,7 +36,7 @@ let pointsOfInterest = [
     "website": "https://www.webercountyutah.gov/Parks/fortb/"
   },
   {
-    "index":4,
+    "index": 4,
     "name": "Ogden Nature Center",
     "category": "Nature & Wildlife",
     "address": "966 W 12th Street, Ogden, UT 84404",
@@ -45,7 +45,7 @@ let pointsOfInterest = [
     "website": "https://www.ogdennaturecenter.org/"
   },
   {
-    "index":5,
+    "index": 5,
     "name": "Ogden Botanical Gardens",
     "category": "Gardens & Recreation",
     "address": "1750 Monroe Blvd, Ogden, UT 84401",
@@ -54,7 +54,7 @@ let pointsOfInterest = [
     "website": "https://www.visitogden.com/trip-planner/itineraries/one-hour-in-ogden/"
   },
   {
-    "index":6,
+    "index": 6,
     "name": "Salomon Center",
     "category": "Entertainment & Adventure",
     "address": "2261 Kiesel Ave, Ogden, UT 84401",
@@ -63,7 +63,7 @@ let pointsOfInterest = [
     "website": "https://www.visitogden.com/things-to-do/attractions/salomon-center/"
   },
   {
-    "index":7,
+    "index": 7,
     "name": "Waterfall Canyon",
     "category": "Outdoor Recreation",
     "address": "Waterfall Canyon Trailhead, Ogden, UT 84403",
