@@ -5,7 +5,10 @@ let pointsOfInterest = [
     "category": "History & Culture",
     "address": "2501 Wall Ave, Ogden, UT 84401",
     "description": "Explore Ogden's railroad history at this historic train station featuring railroad, automobile, and Western heritage museums.",
-    "image": "images/ogden-union-station.webp",
+    "image": {
+      "url": "images/ogden-union-station.webp",
+      "description" : "Picture of the Union Station in Ogden"
+    },
     "website": "https://theunionstation.org/explore/"
   },
   {
@@ -14,7 +17,10 @@ let pointsOfInterest = [
     "category": "Family Attraction",
     "address": "1544 Park Blvd, Ogden, UT 84401",
     "description": "Discover more than 100 life-sized dinosaur sculptures, interactive exhibits, fossils, and educational activities.",
-    "image": "images/dinosaur-park.webp",
+    "image": {
+      "url" : "images/dinosaur-park.webp",
+      "description": "A Family looking at a dinosaur statue."
+    },
     "website": "https://www.dinosaurpark.org/"
   },
   {
@@ -23,7 +29,10 @@ let pointsOfInterest = [
     "category": "Shopping & Entertainment",
     "address": "100-499 25th Street, Ogden, UT 84401",
     "description": "Enjoy Ogden's historic downtown district featuring locally owned restaurants, boutique shops, art galleries, and historic architecture.",
-    "image": "images/historic-25th-street.webp",
+    "image": {
+      "url" : "images/historic-25th-street.webp",
+      "description" : "Business store front from 25th street in ogden"
+    },
     "website": "https://www.visitogden.com/things-to-do/attractions/"
   },
   {
@@ -32,7 +41,10 @@ let pointsOfInterest = [
     "category": "History & Recreation",
     "address": "2450 A Avenue, Ogden, UT 84401",
     "description": "Visit a reconstructed historic trading fort and enjoy fishing, camping, disc golf, walking trails, and outdoor recreation.",
-    "image": "images/fort-buenaventura.webp",
+    "image": {
+      "url": "images/fort-buenaventura.webp",
+      "description" : "A look at Fort Buenaventura park in Ogden"
+    },
     "website": "https://www.webercountyutah.gov/Parks/fortb/"
   },
   {
@@ -41,7 +53,10 @@ let pointsOfInterest = [
     "category": "Nature & Wildlife",
     "address": "966 W 12th Street, Ogden, UT 84404",
     "description": "Explore a 152-acre nature preserve featuring wildlife exhibits, walking trails, bird watching, and educational programs.",
-    "image": "images/ogden-nature.webp",
+    "image": {
+      "url" : "images/ogden-nature.webp",
+      "description": "Ogden Nature center building in winter"
+    },
     "website": "https://www.ogdennaturecenter.org/"
   },
   {
@@ -50,7 +65,10 @@ let pointsOfInterest = [
     "category": "Gardens & Recreation",
     "address": "1750 Monroe Blvd, Ogden, UT 84401",
     "description": "Enjoy beautiful seasonal flowers, landscaped gardens, walking paths, and educational gardening displays across 11 acres.",
-    "image": "images/ogden-flower-garden.webp",
+    "image": {
+      "url" : "images/ogden-flower-garden.webp",
+      "description" : "Beautiful Flowers from a flower garden"
+    },
     "website": "https://www.visitogden.com/trip-planner/itineraries/one-hour-in-ogden/"
   },
   {
@@ -59,16 +77,22 @@ let pointsOfInterest = [
     "category": "Entertainment & Adventure",
     "address": "2261 Kiesel Ave, Ogden, UT 84401",
     "description": "Experience indoor adventures including skydiving, indoor surfing, rock climbing, and other family entertainment activities.",
-    "image": "images/solomon-center.webp",
+    "image": {
+      "url" : "images/solomon-center.webp",
+      "description" : "Storefront of the Solomon center in Ogden"
+    },
     "website": "https://www.visitogden.com/things-to-do/attractions/salomon-center/"
   },
   {
-    "index": 7,
+    "index":7,
     "name": "Waterfall Canyon",
     "category": "Outdoor Recreation",
     "address": "Waterfall Canyon Trailhead, Ogden, UT 84403",
     "description": "Hike a scenic mountain trail leading to a spectacular waterfall surrounded by rugged canyon walls and beautiful mountain scenery.",
-    "image": "images/waterfall-canyon.webp",
+    "image": {
+      "url" : "images/waterfall-canyon.webp",
+      "description" : "Waterfall from the top of waterfall canyon"
+    },
     "website": "https://www.visitogden.com/blog/hike-dine-ogden/"
   }
 ]

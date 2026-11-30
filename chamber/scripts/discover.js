@@ -12,7 +12,7 @@ pointsOfInterest.forEach(point => {
            <h2>${point.name}</h2>
             </div>
             <div class="details">
-               <img src="${point.image}" alt="${point.name} image" width="300" height="200" loading="lazy">
+               <img src="${point.image.url}" alt="${point.image.description} image" width="300" height="200" loading="lazy">
                <p class="description">${point.description}</p>
                <p class="address">${point.address}</p>
                <a href="#" class="button" data-id="${point.index}">Learn More</a>
