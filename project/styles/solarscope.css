@@ -1,0 +1,575 @@
+:root {
+    --background-color: #050816;
+    --primary-color: #2563EB;
+    --secondary-color: #7C3AED;
+    --accent-color: #FBBF24;
+    --light-accent-color: #E5E7EB;
+    --highlight-color: #22D3EE;
+    --text-color: #ffffff;
+    --cards-color: #111827;
+    --header-height: 117px;
+    --border-radius: 5px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+ol, ul {
+	list-style: none;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+h1, h2, h3 {
+    font-family: "Space Grotesk", sans-serif;
+}
+h1 {
+    font-weight: 700;
+    font-size: 46px;
+}
+h2 {
+    font-weight: 600;
+    font-size: 24px;
+}
+h3 {
+    font-weight: 500;
+    font-size: 18px;
+}
+
+button {
+    cursor: pointer;
+}
+
+section {
+    padding: 1rem 2rem 2.5rem;
+    border-bottom: 1px solid var(--accent-color);
+}
+
+article {
+    padding: 0.5rem 1rem;
+}
+
+article p {
+    margin-bottom: 0.5rem;
+    line-height: 1.25;
+}
+
+.section-heading {
+    margin: 1rem 0;
+    text-align: center;
+}
+
+header {
+    background-color: var(--primary-color);
+    position: relative;
+    padding: 1rem;
+    height: var(--header-height);
+    overflow: hidden;
+    border-bottom: 1px solid var(--accent-color);
+}
+
+header img.logo {
+    display: block;
+    height: 75px;
+    position: absolute;
+    right: 15px;
+
+}
+
+button.mobile-menu {
+    position: absolute;
+    top: 15px;
+    background-color: #fff;
+    border: 1px solid #fff;
+    border-radius: var(--border-radius);
+}
+
+.mobile-menu img {
+    height: 75px;
+}
+
+#main-menu {
+    display: block;
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    left: 100vw;
+    top: 117px;
+    background: #000;
+    transition: left ease-in-out 400ms;
+    
+}
+
+#main-menu a {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    color: var(--text-color);
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 2rem;
+    width: 100%;
+    text-align: center;
+}
+
+#main-menu li {
+    height: fit-content;
+    width: 100%;
+    border-bottom: 1px solid var(--text-color);
+}
+
+#main-menu ul {
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero {
+    position: relative;
+    height: calc(75vh - var(--header-height));
+    overflow: hidden;
+    border-bottom: 1px solid var(--accent-color);
+}
+
+.hero .hero-text {
+    position: absolute;
+    top: 35%;
+    width: auto;
+    max-width: 600px;
+    text-align: center;
+    font-weight: 600;
+    background-color: var(--cards-color);
+    padding: 1rem;
+    border: 1px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    z-index: 500;
+}
+
+.hero h1 {
+    color: var(--text-color);
+}
+
+.hero img {
+    width: 100%;
+}
+
+.hero img.planets-page {
+    width: initial;
+    height: initial;
+    max-width: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 100%;
+    min-height: 100%;
+}
+
+
+#welcome {
+    padding: 2rem 1rem;
+    background: var(--cards-color);
+    text-align: center;
+    transition: height ease-in 400ms;
+    border-bottom: 1px solid var(--accent-color);
+}
+
+
+
+.newsletter {
+    background-color: #000;
+    padding: 2rem 1rem;
+}
+
+
+
+.newsletter h3 {
+    margin-bottom: 1rem;
+    text-align: center;
+    
+}
+
+.newsletter p {
+    text-align: center;
+}
+
+.inputs {
+    margin-bottom: 1.5rem;
+}
+
+.li-group {
+    margin-bottom: 0.5rem;
+}
+
+.inputs input {
+    display: block;
+    width: 100%;
+    padding: 0.5rem;
+}
+
+button[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 0.5rem;
+    background-color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    color: var(--text-color);
+    font-size: 24px;
+    
+}
+
+/* .planets-spotlight {
+    min-height: 100vh;
+} */
+
+#planets-container {
+    margin-top: 2rem;
+    border-bottom: 1px solid var(--accent-color);
+}
+
+.planets-spotlight .planet-img {
+    margin-bottom: 1rem;
+}
+
+.planets-spotlight h3 {
+    margin-bottom: 1rem;
+    font-size: 24px;
+}
+
+
+.featured .desktop-section-heading {
+    display: none;
+}
+
+.featured .article-info {
+    margin-top: 1rem;
+}
+
+.article-info a {
+    display: block;
+    color: var(--accent-color);
+    padding: 1rem 0.5rem;
+    width: 100%;
+    margin-top: 1rem;
+    border: 1px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    text-align: center;
+    text-decoration: none;
+
+}
+
+.movie-night .video {
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.video iframe {
+    max-width: 100%;
+    aspect-ratio: 12 /9;
+}
+
+.card {
+    width: 90%;
+    background-color: var(--cards-color);
+    margin: 0 auto 1.5rem;
+    padding: 0.5rem;
+    border: 1px solid var(--highlight-color);
+    border-radius: var(--border-radius);
+}
+
+.card img {
+    margin: 0 auto;
+}
+
+.card-heading {
+    font-size: 24px;
+    padding: 0.75rem;
+    text-align: center;
+}
+
+.card-excerpt {
+    padding: 0.5rem 0;
+}
+
+footer {
+    padding: 1rem;
+    text-align: center;
+}
+
+footer ul {
+    padding: 1rem;
+}
+
+footer li {
+    margin-bottom: 1rem;
+}
+
+footer p a:link {
+    color: var(--accent-color);
+}
+
+.hidden {
+    display: none;
+}
+
+@media screen and (min-width:420px) {
+    h1 {
+        font-size: 56px;
+    }
+    h2 {
+        font-size: 32px;
+    }
+    h3 {
+        font-size: 22px;
+    }
+
+    article {
+        padding: 1rem 2rem;
+    }
+
+    
+
+    .card {
+        max-width: 400px;
+        margin: 0 auto 1rem;
+    }
+
+    .planets-spotlight {
+        min-height: auto;
+    }
+
+    .planets-spotlight .section-heading {
+        margin-bottom: 2rem;
+    }
+
+    #spotlight {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        max-width: 800px;
+        margin: 0 auto;
+        direction: rtl;
+    }
+
+    .spotlight-text {
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+        justify-content: center;
+        padding: 2rem;
+    }
+}
+
+@media screen and (min-width: 700px) {
+    
+    
+
+    #planets-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        
+    }
+    
+    .featured {
+        position: relative;
+        padding: 0;
+        height: 75vh;
+        overflow: hidden;
+    }
+
+
+    .featured .section-heading {
+        display: none;
+    }
+
+    .featured .desktop-section-heading{
+        display: block;
+    }
+
+    .featured .background img {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        min-width: 100%;
+        min-height: 100%;
+    }
+
+    .featured .article-info {
+        position: absolute;
+        color: var(--text-color);
+        width: 50vw;
+        left: 20%;
+        bottom: 15%;
+        background-color: var(--cards-color);
+        padding: 1rem;
+        border: 1px solid var(--accent-color);
+        border-radius: var(--border-radius);
+    }
+
+    .featured a {
+        width: initial;
+        padding: 0;
+        border: none;
+        display: initial;
+        text-decoration: underline;
+    }
+
+    .newsletter form {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        max-width: calc(100vw - 100px);
+        margin: 0 auto;
+    }
+
+    .newsletter .inputs {
+        padding: 1rem;
+        margin-bottom: 0;
+    }
+
+    .newsletter .button {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-content: center;
+        flex-wrap: wrap;
+    }
+
+
+    .newsletter .button button[type="submit"] {
+        display: block;
+        
+        max-width: 200px;
+        height: 4rem;
+    }
+        
+    .footer {
+        position: relative;
+    }
+
+    .footer-social {
+        position: absolute;
+        right: 20px;
+        width: 200px;
+        
+    }
+
+    .footer-social ul {
+        display: flex;
+        gap: 10px;
+    }
+}
+
+@media screen and (min-width: 900px) {
+
+    header img.logo {
+        display: block;
+        height: 75px;
+        position: absolute;
+        left: 15px;
+
+    }
+
+    button.mobile-menu {
+        display: none;
+    }
+
+
+
+    #main-menu {
+        display: block;
+        position: absolute;
+        height: max-content;
+        width: max-content;
+        right: 15px;
+        left: auto;
+        top: 15px;
+        background: inherit;
+        transition: none;
+        
+    }
+
+    #main-menu a {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        color: var(--text-color);
+        font-size: 1.5rem;
+        font-weight: 600;
+        padding: 2rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    #main-menu li {
+        height: auto;
+        width: auto;
+        border: none;
+    }
+
+    #main-menu ul {
+        margin-top: 0;
+        height: fit-content;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+
+    
+    
+
+    #planets-container {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .newsletter form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: right;
+        max-width: calc(100vw - 100px);
+        margin: 0 auto;
+    }
+
+    form .inputs {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .newsletter .button {
+        width: 100%;
+    }
+
+    .movie-night {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .movie-night h2{
+        width: 100%;
+        padding: 2rem 0;
+        text-align: center;
+    }
+
+     .movie-night .video {
+        width: 23vw;
+    }
+
+   
+}

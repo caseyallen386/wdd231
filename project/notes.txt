@@ -1,0 +1,54 @@
+🌌 Background: #050816 — deep space navy
+🔵 Primary: #2563EB — electric blue
+🟣 Secondary: #7C3AED — cosmic purple
+☀️ Accent: #FBBF24 — solar gold
+🌕 Light accent: #E5E7EB — moon/silver
+🩵 Highlight: #22D3EE — cyan
+⬜ Text: #F8FAFC
+🌑 Cards: #111827
+
+typography:
+
+Headings: Space Grotesk — futuristic without being hard to read
+Body: Inter — clean and highly readable
+Numbers/data: JetBrains Mono — great for planet facts, distances, temperatures, etc.
+
+Example hierarchy:
+
+H1: Space Grotesk — 56–72px, Bold
+H2: Space Grotesk — 32–40px, Semi-Bold
+H3: Space Grotesk — 22–28px, Medium
+Body: Inter — 16–18px, Regular
+Labels: Inter — 12–14px, Medium, uppercase
+Stats: JetBrains Mono — 16–20px
+
+
+pages
+
+Planets
+Moons
+Milky Way
+The Sun
+
+In the footer credit Nasa for the content.
+
+Home Page content
+
+The Definition of a Planet
+
+The word goes back to the ancient Greek word planēt, and it means "wanderer."
+
+A more modern definition can be found in the Merriam-Webster dictionary which defines a planet as "any of the large bodies that revolve around the Sun in the solar system."
+
+In 2006, the International Astronomical Union (IAU) - a group of astronomers that names objects in our solar system - agreed on their own definition of the word "planet." This new definition changed caused Pluto's famous "demotion" to a dwarf planet.
+
+The definition of a planet adopted by the IAU says a planet must do three things:
+
+    It must orbit a star (in our cosmic neighborhood, the Sun).
+    It must be big enough to have enough gravity to force it into a spherical shape.
+    It must be big enough that its gravity has cleared away any other objects of a similar size near its orbit around the Sun.
+
+
+the Sun
+
+The Sun is the star at the heart of our solar system. Its gravity holds the solar system together, keeping everything — from the biggest planets to the smallest bits of debris — in its orbit.
