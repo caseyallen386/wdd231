@@ -60,6 +60,18 @@ small devices (600px and up), medium devices (768px and up), large devices (992p
         margin-top: 1rem;
     }
 
+    #listing-container img {
+        height: auto;
+    }
+
+    #listing-container .details{
+        grid-template-columns: 40% 60%;
+        grid-template-areas: 
+        "image address"
+        "image description"
+        "button button";
+    }
+
     footer {
         flex-direction: row;
         justify-content: space-between;
@@ -104,6 +116,11 @@ small devices (600px and up), medium devices (768px and up), large devices (992p
         margin: 0 10px;
     }
 
+    #listing-container{
+        grid-template-columns: 1fr 1fr;
+    }
+
+
 }
 
 @media screen and (min-width: 836px) {
@@ -120,6 +137,8 @@ small devices (600px and up), medium devices (768px and up), large devices (992p
         position: relative;
         top: -120px;
    }
+
+
 
 }
 
@@ -180,5 +199,24 @@ small devices (600px and up), medium devices (768px and up), large devices (992p
     .events-container{
         display: grid;
         grid-template-columns: 1fr 1fr;
+    }
+
+    #listing-container{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    #listing-container .details{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "image"
+        "address"
+        "description"
+        "button";
+    }
+
+    #listing-container .description {
+        max-height: 70px;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
 }

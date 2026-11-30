@@ -790,3 +790,39 @@ input[type=checkbox] {
 .details-grid span:nth-last-of-type(odd) {
     text-align: right;
 }
+
+#listing-container{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+#listing-container .details{
+    padding: 0;
+    display: grid;
+    grid-template-areas: 
+    "image"
+    "address"
+    "description"
+    "button";
+}
+
+#listing-container img{
+    max-width: 100%;
+    grid-area: image;
+}
+
+#listing-container .description{
+    grid-area: description;
+    padding: 0.5rem;
+}
+
+#listing-container .address{
+    grid-area: address;
+    padding: 0.5rem;
+    font-size: smaller;
+}
+
+#listing-container .button{
+    grid-area: button;
+}
