@@ -8,15 +8,14 @@ mobileMenuButton.addEventListener('click', () => {
 
     switch(isOpen) {
         case true:
-
-            menu.style.left = '100vw';
+            menu.style.right = '';
             mobileMenuButton.setAttribute('aria-expanded', 'false');
             setTimeout(() => menu.style.zIndex = '0', 400);
             break;
 
         case false:
 
-            menu.style.left = '0px';
+            menu.style.right = '0px';
             menu.style.zIndex = '1000';
 
             mobileMenuButton.setAttribute('aria-expanded', 'true');
@@ -24,3 +23,5 @@ mobileMenuButton.addEventListener('click', () => {
             break;
     }
 });
+
+
