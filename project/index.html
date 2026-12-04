@@ -15,25 +15,31 @@
 
     <link rel="stylesheet" href="styles/solarscope.css">
 
-    <script src="scripts/solarscope.js" defer></script>
+    <!-- modules -->
+    <script type="module" src="scripts/modules/getdata.js"></script>
+    <script type="module" src="scripts/modules/solarscope.js"></script>
+    <script type="module" src="scripts/modules/home.js"></script>
+    <!-- scripts -->
+
+    
     <script src="scripts/menu.js" defer></script>
     <script src="scripts/hero.js" defer></script>
     <script src="scripts/getdates.js" defer></script>
+    
 
 </head>
 <body>
 
     <header>
-        <img src="images/solar-scope-logo-inverted.svg" alt="Solar Scope Logo" class="logo" loading="lazy">
+        <img src="images/solar-scope-logo-inverted.svg" alt="Solar Scope Logo" class="logo">
         <button class="mobile-menu" id="mobile-menu-button" aria-label="menu-toggle-button" role="button" aria-expanded="false" aria-controls="main-menu"><img src="images/hamburger-menu-button.svg" alt="hamburger-menu-button"></button>
         
         <nav id="main-menu">
             
             <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="planets.html">Planets</a></li>
-                <li><a href="sun.html">The Sun</a></li>
-                <li><a href="earth.html">The Earth</a></li>
+                <li><a href="index.html" aria-label="current page" class="current-page">Home</a></li>
+                <li><a href="solar-system.html">Our Solar System</a></li>
+                <li><a href="daily-pic.html">POTD</a></li>
             </ul>
         </nav>
     </header>

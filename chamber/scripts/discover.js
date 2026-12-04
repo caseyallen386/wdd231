@@ -34,7 +34,7 @@ if (!lastVisit){
 
 } else {
 
-    let days = getVisitDays(lastVisit > 1);
+    let days = getVisitDays(lastVisit);
 
 
     if (days > 0) {

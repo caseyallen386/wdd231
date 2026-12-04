@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="images/solarscope-icon.svg" type="image/x-icon">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WDD 231 | This is a solar system website as the final project of WDD 131 Dynamic development class in Byu-Pathway.">
+    <meta name="author" content="Casey Allen">
+    <title>Beyond Our Solar System | SolarScope</title>
+
+    <link rel="stylesheet" href="styles/solarscope.css">
+
+    <!-- modules -->
+    <script type="module" src="scripts/modules/getdata.js"></script>
+    <script type="module" src="scripts/modules/pic-of-the-day.js"></script>
+
+    <!-- scripts -->
+
+    
+    <script src="scripts/menu.js" defer></script>
+    <script src="scripts/hero.js" defer></script>
+    <script src="scripts/getdates.js" defer></script>
+
+</head>
+<body>
+
+    <header>
+        <img src="images/solar-scope-logo-inverted.svg" alt="Solar Scope Logo" class="logo">
+        <button class="mobile-menu" id="mobile-menu-button" aria-label="menu-toggle-button" role="button" aria-expanded="false" aria-controls="main-menu"><img src="images/hamburger-menu-button.svg" alt="hamburger-menu-button"></button>
+        
+        <nav id="main-menu">
+            
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="solar-system.html">Our Solar System</a></li>
+                <li><a href="daily-pic.html" aria-label="current page" class="current-page">POTD</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        
+        <div class="hero">
+            <div class="hero-text">
+                <h1>Picture Of The Day</h1>
+                <p>Astronomy Pictures from Nasa</p>
+            </div>
+            <picture>
+                <source srcset="images/solar-system.webp" media="(min-width:700px)">
+                <img src="images/solar-system-mobile.webp" alt="Solar System" fetchpriority="high">
+            </picture>
+        </div>
+        
+        <div class="controls">
+            <form action="daily-pic.html">
+                <label for="pic-dates">View other Pictures of the Day</label>
+                <select name="picture-date" id="pic-dates">
+                    <option  value=""></option>
+                </select>
+                <input type="submit" value="See Image">
+            </form>
+        </div>
+        <div id="pic-of-the-day">
+            
+        </div>
+        
+    </main>
+    <footer>
+        <div>
+            <p>The images used in this website belong to the National Aeronautics and Space Administration, for more information and images of our solar system please visit <a href="https://www.nasa.gov/">Nasa.gov</a></p>
+            <p>&lt;Casey Allen&gt; &copy;<span id="currentyear"></span> &lt;/Utah, USA&gt;</p>
+            <p id="last-modified"></p>
+        </div>
+        
+        <nav class="footer-social">
+            
+            <ul>
+                <li><a href="https://www.instagram.com/"><img src="images/insta-icon.png" alt="Instagram"></a></li>
+                <li><a href="https://www.facebook.com/"><img src="images/facebook-icon.png" alt="Facebook"></a></li>
+                <li><a href="https://www.linkedin.com/"><img src="images/linkedin-icon.png" alt="LinkedIn"></a></li>
+                <!-- <li><a href=""><img src="" alt=""></a></li> -->
+            </ul>
+        </nav>
+
+        
+    </footer>
+</body>
+</html>
