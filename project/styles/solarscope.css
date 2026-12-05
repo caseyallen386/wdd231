@@ -25,6 +25,10 @@ ol, ul {
 	list-style: none;
 }
 
+a:link {
+    color: var(--accent-color);
+}
+
 body {
     font-family: "Inter", sans-serif;
     background-color: var(--background-color);
@@ -137,6 +141,11 @@ button.mobile-menu {
     justify-content: center;
 }
 
+#main-menu a.current-page {
+    border-bottom: 1rem solid var(--accent-color);
+    padding: 2rem 2rem 1rem;
+}
+
 .hero {
     position: relative;
     height: calc(75vh - var(--header-height));
@@ -186,7 +195,29 @@ button.mobile-menu {
     border-bottom: 1px solid var(--accent-color);
 }
 
+.controls{
+    width: 320px;
+    margin: 0 auto;
+    padding: 1rem;
+    text-align: center;
+}
 
+.controls label {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.controls select {
+    padding: 7px 10px;
+}
+
+.controls .button {
+    padding: 0.5rem 1rem;
+    background-color: var(--highlight-color);
+    border: none;
+    border-radius: var(--border-radius);
+    /* color: var(--light-accent-color); */
+}
 
 .newsletter {
     background-color: #000;
@@ -311,6 +342,9 @@ footer {
 
 footer ul {
     padding: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
 }
 
 footer li {
@@ -325,251 +359,3 @@ footer p a:link {
     display: none;
 }
 
-@media screen and (min-width:420px) {
-    h1 {
-        font-size: 56px;
-    }
-    h2 {
-        font-size: 32px;
-    }
-    h3 {
-        font-size: 22px;
-    }
-
-    article {
-        padding: 1rem 2rem;
-    }
-
-    
-
-    .card {
-        max-width: 400px;
-        margin: 0 auto 1rem;
-    }
-
-    .planets-spotlight {
-        min-height: auto;
-    }
-
-    .planets-spotlight .section-heading {
-        margin-bottom: 2rem;
-    }
-
-    #spotlight {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        max-width: 800px;
-        margin: 0 auto;
-        direction: rtl;
-    }
-
-    .spotlight-text {
-        display: flex;
-        flex-direction: column;
-        align-content: center;
-        justify-content: center;
-        padding: 2rem;
-    }
-}
-
-@media screen and (min-width: 700px) {
-    
-    
-
-    #planets-container {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        
-    }
-    
-    .featured {
-        position: relative;
-        padding: 0;
-        height: 75vh;
-        overflow: hidden;
-    }
-
-
-    .featured .section-heading {
-        display: none;
-    }
-
-    .featured .desktop-section-heading{
-        display: block;
-    }
-
-    .featured .background img {
-        position: absolute;
-        bottom: 0;
-        left: 50%;
-        transform: translateX(-50%);
-        min-width: 100%;
-        min-height: 100%;
-    }
-
-    .featured .article-info {
-        position: absolute;
-        color: var(--text-color);
-        width: 50vw;
-        left: 20%;
-        bottom: 15%;
-        background-color: var(--cards-color);
-        padding: 1rem;
-        border: 1px solid var(--accent-color);
-        border-radius: var(--border-radius);
-    }
-
-    .featured a {
-        width: initial;
-        padding: 0;
-        border: none;
-        display: initial;
-        text-decoration: underline;
-    }
-
-    .newsletter form {
-        display: grid;
-        grid-template-columns: 2fr 1fr;
-        max-width: calc(100vw - 100px);
-        margin: 0 auto;
-    }
-
-    .newsletter .inputs {
-        padding: 1rem;
-        margin-bottom: 0;
-    }
-
-    .newsletter .button {
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        align-content: center;
-        flex-wrap: wrap;
-    }
-
-
-    .newsletter .button button[type="submit"] {
-        display: block;
-        
-        max-width: 200px;
-        height: 4rem;
-    }
-        
-    .footer {
-        position: relative;
-    }
-
-    .footer-social {
-        position: absolute;
-        right: 20px;
-        width: 200px;
-        
-    }
-
-    .footer-social ul {
-        display: flex;
-        gap: 10px;
-    }
-}
-
-@media screen and (min-width: 900px) {
-
-    header img.logo {
-        display: block;
-        height: 75px;
-        position: absolute;
-        left: 15px;
-
-    }
-
-    button.mobile-menu {
-        display: none;
-    }
-
-
-
-    #main-menu {
-        display: block;
-        position: absolute;
-        height: max-content;
-        width: max-content;
-        right: 15px;
-        left: auto;
-        top: 15px;
-        background: inherit;
-        transition: none;
-        
-    }
-
-    #main-menu a {
-        display: block;
-        text-decoration: none;
-        color: inherit;
-        color: var(--text-color);
-        font-size: 1.5rem;
-        font-weight: 600;
-        padding: 2rem;
-        width: 100%;
-        text-align: center;
-    }
-
-    #main-menu li {
-        height: auto;
-        width: auto;
-        border: none;
-    }
-
-    #main-menu ul {
-        margin-top: 0;
-        height: fit-content;
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: center;
-    }
-
-    
-    
-
-    #planets-container {
-        grid-template-columns: 1fr 1fr 1fr;
-    }
-
-    .newsletter form {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: right;
-        max-width: calc(100vw - 100px);
-        margin: 0 auto;
-    }
-
-    form .inputs {
-        width: 100%;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 12px;
-    }
-
-    .newsletter .button {
-        width: 100%;
-    }
-
-    .movie-night {
-        display: flex;
-        justify-content: space-around;
-        flex-wrap: wrap;
-    }
-
-    .movie-night h2{
-        width: 100%;
-        padding: 2rem 0;
-        text-align: center;
-    }
-
-     .movie-night .video {
-        width: 23vw;
-    }
-
-   
-}
